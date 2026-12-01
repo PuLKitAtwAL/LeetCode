@@ -85,6 +85,7 @@ Each solution contains the problem-specific implementation and supporting inform
 | [0287-find-the-duplicate-number](https://github.com/PuLKitAtwAL/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/PuLKitAtwAL/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0704-binary-search](https://github.com/PuLKitAtwAL/LeetCode/tree/master/0704-binary-search) |
+| [1201-ugly-number-iii](https://github.com/PuLKitAtwAL/LeetCode/tree/master/1201-ugly-number-iii) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/PuLKitAtwAL/LeetCode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Quicksort
 |  |
@@ -102,6 +103,7 @@ Each solution contains the problem-specific implementation and supporting inform
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PuLKitAtwAL/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/PuLKitAtwAL/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1140-stone-game-ii](https://github.com/PuLKitAtwAL/LeetCode/tree/master/1140-stone-game-ii) |
+| [1201-ugly-number-iii](https://github.com/PuLKitAtwAL/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1510-stone-game-iv](https://github.com/PuLKitAtwAL/LeetCode/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/PuLKitAtwAL/LeetCode/tree/master/1563-stone-game-v) |
 | [1927-sum-game](https://github.com/PuLKitAtwAL/LeetCode/tree/master/1927-sum-game) |
@@ -163,6 +165,7 @@ Each solution contains the problem-specific implementation and supporting inform
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/PuLKitAtwAL/LeetCode/tree/master/1201-ugly-number-iii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/PuLKitAtwAL/LeetCode/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/PuLKitAtwAL/LeetCode/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Dynamic Programming
@@ -304,4 +307,24 @@ Each solution contains the problem-specific implementation and supporting inform
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/PuLKitAtwAL/LeetCode/tree/master/0347-top-k-frequent-elements) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/PuLKitAtwAL/LeetCode/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/PuLKitAtwAL/LeetCode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/PuLKitAtwAL/LeetCode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/PuLKitAtwAL/LeetCode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/PuLKitAtwAL/LeetCode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
